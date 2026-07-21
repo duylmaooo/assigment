@@ -1,0 +1,162 @@
+{
+  "producers": [
+    {
+      "id": "1",
+      "name": "Skyline Pictures"
+    },
+    {
+      "id": "2",
+      "name": "Northlight Studios"
+    },
+    {
+      "id": "3",
+      "name": "Amber Reel Films"
+    }
+  ],
+  "directors": [
+    {
+      "id": "1",
+      "fullname": "Lan Pham"
+    },
+    {
+      "id": "2",
+      "fullname": "Minh Tran"
+    },
+    {
+      "id": "3",
+      "fullname": "Julia Novak"
+    }
+  ],
+  "stars": [
+    {
+      "id": "1",
+      "fullname": "Alex Rivera"
+    },
+    {
+      "id": "2",
+      "fullname": "Nora Kim"
+    },
+    {
+      "id": "3",
+      "fullname": "David Chen"
+    },
+    {
+      "id": "4",
+      "fullname": "Sofia Marin"
+    }
+  ],
+  "movies": [
+    {
+      "id": "1",
+      "title": "Nebula Drift",
+      "genre": "Sci-Fi",
+      "duration": 128,
+      "rating": 8.4,
+      "poster": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&q=80",
+      "description": "A salvage crew stranded at the edge of known space discovers a mysterious signal.",
+      "price": 12,
+      "releaseDate": "2026-03-14",
+      "producerId": "1",
+      "directorId": "2",
+      "starIds": ["1", "3"]
+    },
+    {
+      "id": "2",
+      "title": "Midnight Echo",
+      "genre": "Thriller",
+      "duration": 115,
+      "rating": 8.1,
+      "poster": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=80",
+      "description": "A detective investigates mysterious disappearances in an abandoned theater.",
+      "price": 10,
+      "releaseDate": "2025-11-08",
+      "producerId": "2",
+      "directorId": "1",
+      "starIds": ["2", "4"]
+    },
+    {
+      "id": "3",
+      "title": "Kingdom of Ash",
+      "genre": "Fantasy",
+      "duration": 142,
+      "rating": 8.8,
+      "poster": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=600&q=80",
+      "description": "A warrior unites rival kingdoms against an ancient evil.",
+      "price": 15,
+      "releaseDate": "2026-06-20",
+      "producerId": "3",
+      "directorId": "3",
+      "starIds": ["1", "2", "4"]
+    },
+    {
+      "id": "4",
+      "title": "Lost Horizon",
+      "genre": "Adventure",
+      "duration": 124,
+      "rating": 7.9,
+      "poster": "https://images.unsplash.com/photo-1505685296765-3a2736de412f?w=600&q=80",
+      "description": "A group of explorers searches for a forgotten civilization.",
+      "price": 11,
+      "releaseDate": "2024-09-18",
+      "producerId": "1",
+      "directorId": "1",
+      "starIds": ["3", "4"]
+    },
+    {
+      "id": "5",
+      "title": "Silent Waves",
+      "genre": "Drama",
+      "duration": 118,
+      "rating": 8.3,
+      "poster": "https://images.unsplash.com/photo-1513106580091-1d82408b8cd6?w=600&q=80",
+      "description": "A touching story about family, loss, and hope by the sea.",
+      "price": 9,
+      "releaseDate": "2023-12-05",
+      "producerId": "2",
+      "directorId": "2",
+      "starIds": ["1", "2"]
+    },
+    {
+      "id": "6",
+      "title": "Crimson Hunt",
+      "genre": "Action",
+      "duration": 132,
+      "rating": 8.0,
+      "poster": "https://images.unsplash.com/photo-1485846234645-a62644f84728?w=600&q=80",
+      "description": "An elite agent races to stop an international criminal network.",
+      "price": 13,
+      "releaseDate": "2025-07-12",
+      "producerId": "3",
+      "directorId": "1",
+      "starIds": ["2", "3"]
+    },
+    {
+      "id": "7",
+      "title": "Beyond Tomorrow",
+      "genre": "Sci-Fi",
+      "duration": 140,
+      "rating": 9.0,
+      "poster": "https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=600&q=80",
+      "description": "Scientists discover a way to communicate with the future.",
+      "price": 16,
+      "releaseDate": "2026-08-01",
+      "producerId": "1",
+      "directorId": "3",
+      "starIds": ["1", "4"]
+    },
+    {
+      "id": "8",
+      "title": "Shadow City",
+      "genre": "Crime",
+      "duration": 121,
+      "rating": 8.2,
+      "poster": "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?w=600&q=80",
+      "description": "An undercover officer infiltrates the city's most dangerous gang.",
+      "price": 14,
+      "releaseDate": "2025-04-25",
+      "producerId": "2",
+      "directorId": "2",
+      "starIds": ["2", "3", "4"]
+    }
+  ]
+}

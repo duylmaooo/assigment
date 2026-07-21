@@ -1,24 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import { Route, Routes } from 'react-router-dom';
+import Home from './components/Home';
+import MovieDetail from './components/MovieDetail';
+import MovieForm from './components/MovieForm';
+import AddStar from './components/AddStar';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/movie/:id" element={<MovieDetail />} />
+      <Route path="/movie/add" element={<MovieForm />} />
+      <Route path="/movie/edit/:id" element={<MovieForm />} />
+      <Route path="/movie/:id/add-stars" element={<AddStar />} />
+    </Routes>
   );
 }
 
